@@ -1,0 +1,30 @@
+[
+    {
+        "name": "St George's Cathedral",
+        "city": "Cape Town",
+        "province": "Western Cape",
+        "lat": -33.9253,
+        "lng": 18.4241
+    },
+    {
+        "name": "Rhema Bible Church",
+        "city": "Johannesburg",
+        "province": "Gauteng",
+        "lat": -26.1367,
+        "lng": 27.9912
+    },
+    {
+        "name": "Sacred Heart Catholic Church",
+        "city": "Pretoria",
+        "province": "Gauteng",
+        "lat": -25.7461,
+        "lng": 28.1881
+    },
+    {
+        "name": "Durban Methodist Church",
+        "city": "Durban",
+        "province": "KwaZulu-Natal",
+        "lat": -29.8587,
+        "lng": 31.0218
+    }
+]
